@@ -2,7 +2,7 @@
 
 copyright:
   years:  2018, 2026
-lastupdated: "2026-09-01"
+lastupdated: "2026-10-30"
 
 
 keywords:
@@ -224,7 +224,7 @@ Deprecation of `Graduated Tier - Sysdig Secure + Monitor` plan
 Deprecation of Python sdc-client library
 :   The Python library for {{site.data.keyword.mon_full_notm}} is deprecated.
 
-    Users using the library will need to migrate to [Terraform](https://registry.terraform.io/providers/sysdiglabs/sysdig/latest/docs){: external} or the [REST API](/apidocs/monitor) before the library is removed on 18 January 2025.
+    Users using the library will need to migrate to [Terraform](https://registry.terraform.io/providers/sysdiglabs/sysdig/latest/docs){: external} or the [REST API](/docs/apis/monitor) before the library is removed on 18 January 2025.
 
 Deprecation of legacy Metrics Explorer
 :   The {{site.data.keyword.mon_full_notm}} legacy Metrics Explorer is deprecated and will be removed on 18 January 2025.

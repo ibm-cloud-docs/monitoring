@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years:  2018, 2024
-lastupdated: "2024-10-09"
+  years:  2018, 2026
+lastupdated: "2026-10-30"
 
 keywords:
 
@@ -51,7 +51,7 @@ Complete the following steps:
 
     - The Schematics service will continue to send metrics to the Frankfurt region.
 
-    - For Cloud Object Storage buckets, once the service makes the change to send metrics to Madrid, you will continue to receive metrics in Frankfurt. To move the metrics that are gerenared by a bucket to be managed through Madrid, you must use the [COS Resource Configuration API](https://cloud.ibm.com/apidocs/cos/cos-configuration){: external} to reconfigure the {{site.data.keyword.mon_short}} instance to the one located in Madrid. Otherwise, these metrics will continue to go to the instance that is configured for the bucket.
+    - For Cloud Object Storage buckets, once the service makes the change to send metrics to Madrid, you will continue to receive metrics in Frankfurt. To move the metrics that are gerenared by a bucket to be managed through Madrid, you must use the [COS Resource Configuration API](/docs/apis/cos/cos-configuration){: external} to reconfigure the {{site.data.keyword.mon_short}} instance to the one located in Madrid. Otherwise, these metrics will continue to go to the instance that is configured for the bucket.
 
 2. Customize the UI for the new instance as needed. Add your custom dashboards.
 
