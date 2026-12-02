@@ -2,7 +2,7 @@
 
 copyright:
   years:  2018, 2026
-lastupdated: "2026-10-21"
+lastupdated: "2026-10-30"
 
 keywords: 
 
@@ -77,7 +77,7 @@ ibmcloud resource service-instance-update MY_SERVICE-INSTANCE --service-endpoint
 ```
 {: pre}
 
-Or you can use the [Resource Controller API](https://cloud.ibm.com/apidocs/resource-controller), with a `PATCH` request to the [/resource_instances/{id}](https://cloud.ibm.com/apidocs/resource-controller/resource-controller#update-resource-instance) endpoint.
+Or you can use the [Resource Controller API](/docs/apis/resource-controller), with a `PATCH` request to the [/resource_instances/{id}](/docs/apis/resource-controller/resource-controller#update-resource-instance) endpoint.
 
 After you enable private endpoints, the API calls that are made through a public endpoint are rejected.
 

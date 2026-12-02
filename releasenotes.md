@@ -2,7 +2,7 @@
 
 copyright:
   years:  2018, 2026
-lastupdated: "2026-09-01"
+lastupdated: "2026-12-02"
 
 
 keywords:
@@ -21,6 +21,12 @@ content-type: release-note
 Use these release notes to learn about the latest updates to {{site.data.keyword.mon_full}}.
 {: shortdesc}
 
+## November 25 2026
+{: #monitoring-Nov252026}
+{: release-note}
+
+Export and Import Dashboards as JSON now available
+:   You can export dashboards as JSON files, from the Dashboard Manager or from the dashboard itself, and import them back, one at a time or in bulk using a ZIP file.
 
 ## July 30 2026
 {: #monitoring-July302026}
@@ -224,7 +230,7 @@ Deprecation of `Graduated Tier - Sysdig Secure + Monitor` plan
 Deprecation of Python sdc-client library
 :   The Python library for {{site.data.keyword.mon_full_notm}} is deprecated.
 
-    Users using the library will need to migrate to [Terraform](https://registry.terraform.io/providers/sysdiglabs/sysdig/latest/docs){: external} or the [REST API](/apidocs/monitor) before the library is removed on 18 January 2025.
+    Users using the library will need to migrate to [Terraform](https://registry.terraform.io/providers/sysdiglabs/sysdig/latest/docs){: external} or the [REST API](/docs/apis/monitor) before the library is removed on 18 January 2025.
 
 Deprecation of legacy Metrics Explorer
 :   The {{site.data.keyword.mon_full_notm}} legacy Metrics Explorer is deprecated and will be removed on 18 January 2025.
